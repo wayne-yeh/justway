@@ -63,6 +63,8 @@ public interface Printer {
 
 4.bean 的名字通常是**小寫名稱**。
 
+
+
 ```Java
 @Component
 public class Teacher {
