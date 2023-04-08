@@ -121,3 +121,5 @@ link = "mailto:wljustin59@gmail.com"
 [markup]
   [markup.highlight]
     style = 'friendly'
+[permalinks]
+  post = "/:slug/"
