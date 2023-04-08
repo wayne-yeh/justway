@@ -16,7 +16,7 @@ Spring framework 是 java 常用的框架, 同時 Spring Boot 又簡化原本 Sp
 
 優點: **使類別的關聯性降低** 。
 
-現在有兩種牌(**Cannon** 和 **Hp**)印表機, 實作印表機, 但我們只要能使用印表機列印就好, **不用管哪個牌子**, 都是需要 _New HpPrinter()_ 但如果hp印表機壞了, 使用印表機的人就都要更換每個Printer 改成New CanonPrinter(), 人跟印表機產生**依賴關係**。
+現在有兩種牌(**Cannon** 和 **Hp**)印表機, 實作印表機, 但我們只要能使用印表機列印就好, **不用管哪個牌子**, 都是需要 _New HpPrinter()_ 但如果hp印表機壞了, 使用印表機的人就都要更換每個printer 改成 New CanonPrinter(), 人跟印表機產生**依賴關係**。
 
 ```Java
 //老師使用印表機列印
@@ -47,10 +47,7 @@ public interface Printer {
     void print(String message);
 }
 ```
-
-:
-
-**將印表機都給 Spring 容器管理**
+方法: **將印表機都給 Spring 容器管理**
 
 使用:
 
@@ -104,6 +101,5 @@ public class Teacher {
     }
 }
 ```
-心得
-
-我們可藉由 Spring IOC 減少人和印表機的**依賴關係**。後續會在跟大家分享其他Spring Boot 其他用法。
+心得:
+我們可藉由 Spring IOC 減少人和印表機的**依賴關係**。後續會在跟大家分享其他 Spring Boot 其他用法。
