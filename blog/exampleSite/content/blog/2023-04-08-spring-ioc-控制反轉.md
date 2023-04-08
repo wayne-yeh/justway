@@ -7,13 +7,13 @@ categories:
   - Programming Language
 type: post
 ---
-Spring framework 是在學習 Java 常使用的框架, 同時 Spring Boot 推出後又簡化原本 Spring framework 的開發。
+Spring framework 是 java 常用的框架, 同時 Spring Boot 推出後又簡化原本 Spring framework 。
 
 **Spring IOC** 
 
-目的: 將 **Object** 的控制權交由 **Spring 容器**管理
+目的: 將 **Object** 的控制權交由 **Spring 容器**管理 。
 
-優點: **使類別的關聯性降低**
+優點: **使類別的關聯性降低** 。
 
 情境:
 
@@ -63,8 +63,6 @@ public interface Printer {
 
 4.bean 的名字通常是**小寫名稱**。
 
-
-
 ```Java
 @Component
 public class Teacher {
@@ -111,5 +109,9 @@ public class Teacher {
 }
 ```
 
+
+
 結論
-藉由 Spring 容器管理可降低人和印表機的**依賴關係**。
+
+
+藉由 Spring 容器管理人和印表機的**依賴關係**。
