@@ -109,9 +109,6 @@ public class Teacher {
 }
 ```
 
-
-
 結論
 
-
-藉由 Spring 容器管理人和印表機的**依賴關係**。
+藉由 Spring 容器人和印表機的**依賴關係**。
