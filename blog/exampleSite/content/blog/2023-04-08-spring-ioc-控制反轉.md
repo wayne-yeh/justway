@@ -7,19 +7,15 @@ categories:
   - Programming Language
 type: post
 ---
-Spring framework 是在學習 Java 最常使用的框架, 同時 Spring Boot 推出後又簡化原本 Spring framework 的開發。
+Spring framework 是在學習 Java 常使用的框架, 同時 Spring Boot 推出後又簡化原本 Spring framework 的開發。
 
 **Spring IOC** 
 
 目的: 將 **Object** 的控制權交由 **Spring 容器**管理
 
-
 優點: **使類別的關聯性降低**
 
-
 情境:
-
-
 
 舉例來說, 現在有兩種品牌(**Cannon** 和 **Hp**)印表機, 同時實作印表機,
 但我們如果只要使用印表機, 但**不用管哪個牌子**, 以往都是需要 *New HpPrinter()* 或是 *New Canon()*
@@ -57,23 +53,15 @@ public interface Printer {
 
 使用解決方式
 
-
 **將印表機都給 Spring 容器管理**
-
-
 
 1.在類別(老師和印表機)加上 **@Component**, 即可存放在Spring 裡面。
 
-
 2.在物件(印表機)加上 **@Auowired**, 依賴注入, Spring 決定物件。
-
 
 3.加上@Component的物件, 有 Spring 所創建的容器就叫做 **bean**。
 
-
 4.bean 的名字通常是**小寫名稱**。
-
-
 
 ```Java
 @Component
@@ -104,7 +92,7 @@ public class HpPrinter implements Printer {
 **DI 依賴注入(Dependency Injection)**
 取得Spring 的object行為。
 
-如果同時有兩台印表機, 這時使用 **@Qualifier** 
+如果同時有兩台印表機, 使用 **@Qualifier** 。
 
 ```Java
 @Component
@@ -122,4 +110,4 @@ public class Teacher {
 ```
 
 結論
-藉由 Spring 容器管理可降低人和印表機的**依賴關係**
+藉由 Spring 容器管理可降低人和印表機的**依賴關係**。
