@@ -15,7 +15,7 @@
 
         <h2>{{ .Title | markdownify }}</h2>
         <div class="mb-3 post-meta">
-          <span>&emsp;&nbsp;By {{if .Params.Author}}{{ .Params.Author }}{{else}}{{.Site.Params.Author}}{{end}}</span>
+          <span>By {{if .Params.Author}}{{ .Params.Author }}{{else}}{{.Site.Params.Author}}{{end}}</span>
           {{ if not .Params.HideDate }}&nbsp;
           <span>{{ .PublishDate.Format "2006-01-02" }}</span>
           {{ end }}
@@ -24,14 +24,14 @@
         <img src="{{ .Params.Image | absURL }}" class="img-fluid w-100 mb-4" alt="{{ .Title | markdownify }}">
         {{ end }}
         
-        <div class="content mb-8">
+        <div class="content mb-10">
           {{ .Content }}
         </div>
 
 
         <!-- comments -->
         <script src="/js/utterances.js"></script>
-        <div id="utterances" style="width: 100px; height: 150px;" ></div>
+        <div id="utterances" style="width: 100px; height: 100px;" ></div>
 
       </div>
     </div>
