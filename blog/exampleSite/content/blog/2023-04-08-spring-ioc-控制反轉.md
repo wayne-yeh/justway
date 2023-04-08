@@ -103,7 +103,7 @@ public class Teacher {
 	private printer; 
 	//給Spring 容器去決定使用canonPrinter 印表機
 
-	public void use(){
+	public void use() {
 		printer.print("老師正在使用")
 	}
 }
