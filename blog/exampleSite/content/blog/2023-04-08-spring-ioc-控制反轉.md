@@ -63,6 +63,8 @@ public interface Printer {
 
 4.bean 的名字通常是**小寫名稱**。
 
+
+
 ```Java
 @Component
 public class Teacher {
@@ -103,7 +105,7 @@ public class Teacher {
 	private printer; 
 	//給Spring 容器去決定使用canonPrinter 印表機
 
-	public void use(){
+	public void use() {
 		printer.print("老師正在使用")
 	}
 }
