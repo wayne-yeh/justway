@@ -54,9 +54,9 @@ public interface Printer {
 
 1.在類別 (老師和印表機) 加上 **@Component**, 即可存放在 Spring 。
 
-2.在變數 (印表機) 加上 **@Auowired** 依賴注入, 由 Spring 決定。
+2.在變數 (印表機) 加上 **@Auowired** 依賴注入, 由 Spring 決定要用哪個印表機 。
 
-3.加上 @Component 物件, **bean**, Spring 所創建。
+3.加上 @Component 物件,  **bean**。
 
 4.bean 的名字通常是**小寫名稱**。
 
