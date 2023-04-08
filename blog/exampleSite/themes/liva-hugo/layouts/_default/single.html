@@ -6,14 +6,14 @@
       </br>
 
       <div class="col-lg-10 mx-auto">
-        &emsp;&nbsp;{{ range .Params.Categories }}
+        {{ range .Params.Categories }}
         <a href="{{ `categories/` | relLangURL }}{{ . | urlize | lower }}"
           class="text-primary">{{ . | title | humanize }}</a>
         {{ end }}
       </br>
       </br>
 
-        <h2>&nbsp;&nbsp;{{ .Title | markdownify }}</h2>
+        <h2>{{ .Title | markdownify }}</h2>
         <div class="mb-3 post-meta">
           <span>&emsp;&nbsp;By {{if .Params.Author}}{{ .Params.Author }}{{else}}{{.Site.Params.Author}}{{end}}</span>
           {{ if not .Params.HideDate }}&nbsp;
@@ -24,14 +24,14 @@
         <img src="{{ .Params.Image | absURL }}" class="img-fluid w-100 mb-4" alt="{{ .Title | markdownify }}">
         {{ end }}
         
-        <div class="content mb-5">
+        <div class="content mb-8">
           {{ .Content }}
         </div>
 
 
         <!-- comments -->
         <script src="/js/utterances.js"></script>
-        <div id="utterances" style="width: 100px; height: 200px;" ></div>
+        <div id="utterances" style="width: 100px; height: 150px;" ></div>
 
       </div>
     </div>
