@@ -2,7 +2,7 @@
 title: Spring IOC 控制反轉
 date: 2023-04-08T08:04:50.884Z
 draft: false
-description: Spring 筆記
+description: Spring Boot
 categories:
   - Programming Language
 type: post
