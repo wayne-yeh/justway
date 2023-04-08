@@ -47,10 +47,7 @@ public interface Printer {
     void print(String message);
 }
 ```
-
-:
-
-**將印表機都給 Spring 容器管理**
+方法: **將印表機都給 Spring 容器管理**
 
 使用:
 
@@ -104,6 +101,5 @@ public class Teacher {
     }
 }
 ```
-心得
-
+心得:
 我們可藉由 Spring IOC 減少人和印表機的**依賴關係**。後續會在跟大家分享其他 Spring Boot 其他用法。
