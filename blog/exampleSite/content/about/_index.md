@@ -13,5 +13,5 @@ description: "this is meta description"
 type: "about"
 ---
 
-我是 Wayne Yeh, 目前在 camLine 擔任軟體工程師, 主要為電子產業提供軟體服務
+I'm Wayne Yeh, and I am currently working as a software engineer at TAO Digital Solutions.
 Skill in Java, Spring Boot, SQL and Linux.
