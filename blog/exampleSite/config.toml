@@ -116,7 +116,7 @@ link = "https://www.linkedin.com/in/yeh-wayne-94763219b/"
 [[params.social]]
 title = "email"
 icon = "ti-email" # themify icon : https://themify.me/themify-icons
-link = "mailto:wljustin59@gmail.com"
+link = "mailto:yehwayne.tech@gmail.com"
 
 [markup]
   [markup.highlight]
