@@ -70,8 +70,8 @@ weight = 1
 logo = "images/logo.png"
 home = "Home"
 # Meta data
-description = "韋恩部落-應用工具筆記＆技術分享 "
-author = "Ｗayne (韋恩)  "
+description = "Wayne's Blog "
+author = "Ｗayne"
 # Google Analitycs
 googleAnalitycsID = "UA-252541310-1"
 
