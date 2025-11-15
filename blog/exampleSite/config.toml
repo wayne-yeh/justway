@@ -106,7 +106,7 @@ expire_days = 2
 [[params.social]]
 title = "github"
 icon = "ti-github" # themify icon : https://themify.me/themify-icons
-link = "https://github.com/Justin-way"
+link = "https://github.com/wayne-yeh"
 
 [[params.social]]
 title = "linkedin"
